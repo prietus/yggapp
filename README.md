@@ -8,7 +8,7 @@ A native iOS and macOS client for the [Yggdrasil Network](https://yggdrasil-netw
 
 **[prietus.github.io/yggapp/ios](https://prietus.github.io/yggapp/ios/)**: open it in Safari on the iPhone and tap **Install on iPhone**.
 
-It's an ad hoc build, so Apple only lets it run on iPhones registered by the developer (up to 100 a year). To get yours added, send its UDID privately to [prietus](https://github.com/prietus): connect the iPhone to a Mac, select it in Finder and click the line under its name until the UDID appears. If iOS asks for Developer Mode, turn it on in Settings → Privacy & Security and restart.
+It's an ad hoc build, so Apple only lets it run on iPhones registered by the developer (up to 100 a year). To get yours added, use the **Email my UDID** button on that page: connect the iPhone to a Mac, select it in Finder, click the line under its name until the UDID appears, and send it along with the iPhone model. If iOS asks for Developer Mode, turn it on in Settings → Privacy & Security and restart.
 
 New builds are made with `release/adhoc-ios.sh`, which picks up every registered device and updates the install page.
 
