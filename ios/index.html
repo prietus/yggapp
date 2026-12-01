@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YggApp for iPhone</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root { --bg:#f5f5f7; --card:#fff; --text:#1d1d1f; --muted:#6e6e73; --accent:#6e7ff3; --border:#e5e5ea; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#000; --card:#1c1c1e; --text:#f5f5f7; --muted:#a1a1a6; --accent:#8f9cf7; --border:#38383a; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.5 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  main { max-width:560px; margin:0 auto; padding:32px 16px 48px; }
+  header { text-align:center; margin-bottom:24px; }
+  header img { width:96px; height:96px; border-radius:22px; box-shadow:0 4px 16px rgba(0,0,0,.15); }
+  h1 { font-size:28px; margin:12px 0 4px; }
+  .sub { color:var(--muted); margin:0; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; margin:16px 0; }
+  .install { display:block; text-align:center; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:14px; border-radius:12px; }
+  h2 { font-size:18px; margin:0 0 8px; }
+  ol, ul { padding-left:20px; margin:8px 0 0; }
+  li { margin:4px 0; }
+  .muted { color:var(--muted); font-size:15px; }
+  a { color:var(--accent); }
+  code { font-size:15px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon-512.png" alt="YggApp icon">
+    <h1>YggApp for iPhone</h1>
+    <p class="sub">Yggdrasil mesh network client · version 0.1.4</p>
+  </header>
+
+  <div class="card">
+    <a class="install" href="itms-services://?action=download-manifest&amp;url=https://prietus.github.io/yggapp/ios/manifest.plist">Install on iPhone</a>
+    <p class="muted">Open this page in <strong>Safari on the iPhone</strong>. After tapping Install, the app appears on your Home Screen.</p>
+  </div>
+
+  <div class="card">
+    <h2>Only registered iPhones can install it</h2>
+    <p>This is an <em>ad hoc</em> build: Apple only lets it run on devices registered by the developer (up to 100 a year). To get yours added, send its UDID privately to <a href="https://github.com/prietus">prietus</a>:</p>
+    <ol>
+      <li>Connect the iPhone to a Mac and select it in Finder.</li>
+      <li>Click the line under the device name until the <strong>UDID</strong> appears, then right-click it and copy it.</li>
+    </ol>
+    <p class="muted">You'll get a message when a new build that includes your iPhone is up; reinstall from this page.</p>
+  </div>
+
+  <div class="card">
+    <h2>If iOS says "Developer Mode required"</h2>
+    <p>Go to <strong>Settings → Privacy &amp; Security → Developer Mode</strong>, turn it on and restart the iPhone. Then open YggApp again.</p>
+  </div>
+
+  <div class="card">
+    <h2>About</h2>
+    <p>YggApp gives your iPhone a <code>200::/7</code> address on the <a href="https://yggdrasil-network.github.io/">Yggdrasil</a> network and resolves <code>.ygg</code> names, alongside your normal internet. Source code, the macOS app and Homebrew install: <a href="https://github.com/prietus/yggapp">github.com/prietus/yggapp</a>.</p>
+    <p class="muted">Builds stop opening when the developer's yearly membership renews; install the latest from this page if that happens.</p>
+  </div>
+</main>
+</body>
+</html>
