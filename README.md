@@ -2,7 +2,15 @@
 
 A native iOS and macOS client for the [Yggdrasil Network](https://yggdrasil-network.github.io/): an end-to-end encrypted IPv6 overlay mesh. Your iPhone or Mac gets its own `200::/7` address and can reach any Yggdrasil node or service directly, alongside your normal internet.
 
-> **Status: alpha.** Every feature below has been tested on a real iPhone and Mac. The macOS app can be downloaded below. The iOS app is not on the App Store or TestFlight yet, so on iPhone you need to build it yourself (see [Building](#building)).
+> **Status: alpha.** Every feature below has been tested on a real iPhone and Mac. The macOS app can be downloaded below. The iOS app is not on the App Store (Apple only accepts VPN-type apps from organizations), so on iPhone it is installed as an ad hoc build on registered devices, or built from source (see [Building](#building)).
+
+## Install on iPhone
+
+**[prietus.github.io/yggapp/ios](https://prietus.github.io/yggapp/ios/)**: open it in Safari on the iPhone and tap **Install on iPhone**.
+
+It's an ad hoc build, so Apple only lets it run on iPhones registered by the developer (up to 100 a year). To get yours added, send its UDID privately to [prietus](https://github.com/prietus): connect the iPhone to a Mac, select it in Finder and click the line under its name until the UDID appears. If iOS asks for Developer Mode, turn it on in Settings → Privacy & Security and restart.
+
+New builds are made with `release/adhoc-ios.sh`, which picks up every registered device and updates the install page.
 
 ## Download for macOS
 
