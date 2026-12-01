@@ -40,12 +40,15 @@
 
   <div class="card">
     <h2>Only registered iPhones can install it</h2>
-    <p>This is an <em>ad hoc</em> build: Apple only lets it run on devices registered by the developer (up to 100 a year). To get yours added, send its UDID privately to <a href="https://github.com/prietus">prietus</a>:</p>
+    <p>This is an <em>ad hoc</em> build: Apple only lets it run on devices registered by the developer (up to 100 a year). To get yours added, email its <strong>UDID</strong> (the device identifier):</p>
     <ol>
       <li>Connect the iPhone to a Mac and select it in Finder.</li>
       <li>Click the line under the device name until the <strong>UDID</strong> appears, then right-click it and copy it.</li>
+      <li>Send it with the button below, along with the iPhone model.</li>
     </ol>
-    <p class="muted">You'll get a message when a new build that includes your iPhone is up; reinstall from this page.</p>
+    <a class="install" id="udid-mail" href="#">Email my UDID</a>
+    <p class="muted" id="udid-address">support [at] priet [dot] us</p>
+    <p class="muted">You'll get a reply when a new build that includes your iPhone is up; then install from this page.</p>
   </div>
 
   <div class="card">
@@ -59,5 +62,16 @@
     <p class="muted">Builds stop opening when the developer's yearly membership renews; install the latest from this page if that happens.</p>
   </div>
 </main>
+<script>
+  // Assemble the address at runtime so it isn't in the HTML for scrapers.
+  (function () {
+    var addr = ["support", "priet.us"].join("@");
+    var subject = "YggApp UDID";
+    var body = "UDID: \niPhone model: \nName (optional): \n";
+    var link = document.getElementById("udid-mail");
+    link.href = "mailto:" + addr + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    document.getElementById("udid-address").textContent = addr;
+  })();
+</script>
 </body>
 </html>
